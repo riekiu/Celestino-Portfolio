@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Cyrus Celestino Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a2e0e6ad54.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Cyrus</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#goals">Goals</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1 class="fade">Hi, I'm <span>John Cyrus Celestino</span></h1>
+            <p class="fade">19 • 2nd Year Computer Science Student</p>
+            <a href="#about" class="btn fade">View More</a>
+        </div>
+        <img src="1.jpeg" class="hero-img slide" alt="Profile Picture">
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-desc fade">I'm a 2nd-year Computer Science student who enjoys learning step-by-step. I'm not a hardcore programmer, but I love exploring technology, improving myself, and working on simple school projects that help me grow. I like balancing my studies with hobbies like sports, movies, and traveling.</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-list">
+            <div class="skill-card fade"><i class="fas fa-code"></i> Basic Programming</div>
+            <div class="skill-card fade"><i class="fas fa-laptop"></i> Basic Web Development</div>
+            <div class="skill-card fade"><i class="fas fa-database"></i> Basic Database Handling</div>
+            <div class="skill-card fade"><i class="fas fa-users"></i> Collaboration</div>
+            <div class="skill-card fade"><i class="fas fa-comments"></i> Communication</div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="hobbies">
+        <h2 class="section-title">Hobbies</h2>
+        <div class="hobby-list">
+            <div class="hobby-card fade"><h3><i class="fas fa-basketball-ball"></i> Sports</h3><p>I enjoy playing and watching sports.</p></div>
+            <div class="hobby-card fade"><h3><i class="fas fa-film"></i> Movies</h3><p>I love watching movies in different genres.</p></div>
+            <div class="hobby-card fade"><h3><i class="fas fa-plane"></i> Travel</h3><p>Traveling gives me peace and inspiration.</p></div>
+        </div>
+    </section>
+
+    <section id="goals" class="goals">
+        <h2 class="section-title">Goals</h2>
+        <ul class="goals-list fade">
+            <li>Improve my coding confidence</li>
+            <li>Learn more about web development</li>
+            <li>Explore different areas in Computer Science</li>
+            <li>Build more simple school projects</li>
+            <li>Graduate and find stable opportunities</li>
+        </ul>
+    </section>
+
+    <section class="motto">
+        <h2 class="section-title">Motto</h2>
+        <p class="quote fade">“I'm not the best, but I'm improving.”</p>
+    </section>
+
+    <section id="contact" class="contact-section fade">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="contact-subtext fade">I'd love to hear from you! Click below to send me an email.</p>
+
+        <div class="contact-container">
+            <div class="contact-info fade">
+                <h3>Email</h3>
+                <p>cyruscelestino@gmail.com</p>
+                <button id="openEmailForm" class="contact-btn"><i class="fas fa-envelope"></i> Send Email</button>
+            </div>
+            <div class="contact-info fade">
+                <h3>Facebook</h3>
+                <p>John Cyrus Celestino</p>
+                <a href="https://www.facebook.com/share/1DEk9z1jVy/" target="_blank" class="contact-btn"><i class="fab fa-facebook"></i> Visit Profile</a>
+            </div>
+        </div>
+
+        <!-- Email Form Panel -->
+        <div id="emailFormPanel" class="email-panel">
+            <div class="email-form-container">
+                <span id="closeEmailForm" class="close-btn">&times;</span>
+                <h3>Send Email</h3>
+                <input type="text" id="emailName" placeholder="Your Name">
+                <input type="email" id="emailAddress" placeholder="Your Email">
+                <input type="text" id="emailSubject" placeholder="Subject">
+                <textarea id="emailMessage" placeholder="Message"></textarea>
+                <button id="sendEmailBtn">Send</button>
+                <p id="emailStatus" class="email-status"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 John Cyrus Celestino • Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
